@@ -6,3 +6,4 @@
 - 2026-07-29: add frontend skeleton
 - 2026-07-29: fix mint logic edge case
 - 2026-08-01: add events for tracking
+- 2026-08-01: add metadata generation script
