@@ -8,3 +8,4 @@
 - 2026-08-01: add events for tracking
 - 2026-08-01: add metadata generation script
 - 2026-08-04: add whitelist merkle verification
+- 2026-08-04: add frontend skeleton
