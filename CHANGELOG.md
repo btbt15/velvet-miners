@@ -7,3 +7,4 @@
 - 2026-07-29: fix mint logic edge case
 - 2026-08-01: add events for tracking
 - 2026-08-01: add metadata generation script
+- 2026-08-04: add whitelist merkle verification
