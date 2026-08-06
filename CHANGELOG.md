@@ -11,3 +11,4 @@
 - 2026-08-04: add frontend skeleton
 - 2026-08-04: clean up unused imports
 - 2026-08-06: add opensea metadata fields
+- 2026-08-06: add tests for the allowlist
